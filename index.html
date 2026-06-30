@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anas Traders | Premium Plywood, Hardware & Laminates Amroha</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Anas Traders in Amroha, Uttar Pradesh (244221) is a premium dealer of high-quality Plywood (BWP/MR), designer Fancy Doors, luxury Laminates, modular Kitchen Accessories, and premium Hardware. Experience our interactive 3D Material Studio.">
+    <meta name="keywords" content="Anas Traders, Amroha, Plywood, Hardware, Fancy Doors, Kitchen Accessories, Laminates, CenturyPly, Greenply, BWP PWP Marine Plywood, Uttar Pradesh, 3D Visualizer, Interior Design">
+    <meta name="author" content="Anas Traders">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Anas Traders | Premium Plywood, Hardware & Laminates Amroha">
+    <meta property="og:description" content="Explore our premium range of Plywood, Hardware, Laminates, and Fancy Doors. Use our interactive 3D Studio to visualize wood and laminate finishes.">
+    <meta property="og:image" content="assets/hero_bg.png">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts and Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-container">
+        <div class="loader-content">
+            <img src="assets/logo.png" alt="Anas Traders Logo" class="loader-logo-img" onerror="this.style.display='none'">
+            <h1 class="loader-logo">ANAS TRADERS</h1>
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Background 3D Canvas -->
+    <canvas id="bg-canvas" class="webgl-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-main">ANAS</span>
+                <span class="logo-sub">TRADERS</span>
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">Legacy</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#visualizer-section" class="nav-link">3D Studio</a>
+                <a href="#quality" class="nav-link">Quality</a>
+                <a href="#contact" class="nav-link contact-btn-nav">Get Quote</a>
+            </nav>
+            
+            <button class="mobile-toggle" aria-label="Toggle menu" id="mobile-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="badge" style="font-weight: 800; font-size: 1.1em; letter-spacing: 0.5px;">Established Showroom in Amroha</div>
+                <h1 class="hero-title">
+                    Crafting Luxury <br>
+                    <span class="text-gradient">From Wood to Wonders</span>
+                </h1>
+                <p class="hero-desc">
+                    Anas Traders offers premium-grade Plywood, high-end Laminates, designer Doors, smart Hardware, and elegant Kitchen Accessories. Elevate your spaces with architectural-grade materials.
+                </p>
+                <div class="hero-ctas">
+                    <a href="#visualizer-section" class="btn btn-primary">
+                        <span>Interactive 3D Studio</span>
+                        <i class="fa-solid fa-cube"></i>
+                    </a>
+                    <a href="#products" class="btn btn-secondary">
+                        <span>Explore Catalog</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator">
+                <span>Scroll to Explore</span>
+                <div class="mouse-icon">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About / Legacy Section -->
+        <section id="about" class="about-section glass-section">
+            <div class="section-container">
+                <div class="grid grid-2">
+                    <div class="about-text">
+                        <span class="section-subtitle">OUR LEGACY</span>
+                        <h2 class="section-title">Redefining Spaces in Uttar Pradesh</h2>
+                        <p class="section-desc">
+                            Located in the historic town of Amroha, Anas Traders has established itself as the premier partner for architects, interior designers, and homeowners. We bridge the gap between premium material science and breathtaking interior aesthetics.
+                        </p>
+                        <div class="stat-container">
+                            <div class="stat-item">
+                                <span class="stat-num">ISI</span>
+                                <span class="stat-lbl">Certified Products</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num">100%</span>
+                                <span class="stat-lbl">Boiling Water Proof</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num">E0</span>
+                                <span class="stat-lbl">Low Emission Boards</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-card">
+                        <div class="glass-card premium-card">
+                            <i class="fa-solid fa-gem card-icon-gold"></i>
+                            <h3>Why Anas Traders?</h3>
+                            <p>We handpick only the highest quality wood panels, high-pressure laminates, and sturdy hardware. Partnering with elite makers, we ensure your furniture is immune to moisture, pests, and time.</p>
+                            <ul class="points-list">
+                                <li><i class="fa-solid fa-circle-check text-gold"></i> Genuine Branded Stock</li>
+                                <li><i class="fa-solid fa-circle-check text-gold"></i> Termite & Borer Proof Warranties</li>
+                                <li><i class="fa-solid fa-circle-check text-gold"></i> Custom Sizes & Thicknesses</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Categories -->
+        <section id="products" class="products-section">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">OUR OFFERINGS</span>
+                    <h2 class="section-title">Architectural-Grade Portfolio</h2>
+                    <p class="section-desc max-w-600">Curated materials selected for durability, texture, and visual brilliance. Click a category to view specifications.</p>
+                </div>
+
+                <div class="grid grid-3 product-grid">
+                    <!-- Plywood -->
+                    <div class="glass-card product-card">
+                        <div class="product-icon-wrap">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                        <h3>Plywood & Blockboards</h3>
+                        <p>Boiling Water Proof (BWP) IS:710 Marine Plywood and Commercial Moisture Resistant (MR) IS:303 sheets. Immune to extreme moisture, warping, and borer termites.</p>
+                        <div class="product-tags">
+                            <span>IS:710 Marine</span>
+                            <span>HDHMR</span>
+                            <span>Blockboards</span>
+                        </div>
+                    </div>
+
+                    <!-- Laminates -->
+                    <div class="glass-card product-card">
+                        <div class="product-icon-wrap">
+                            <i class="fa-solid fa-palette"></i>
+                        </div>
+                        <h3>Laminates & Veneers</h3>
+                        <p>Luxury High-Gloss, Anti-Fingerprint Matte, Acrylic, and Metallic laminates. Available in natural textures, wooden grains, stone finishes, and solid colors.</p>
+                        <div class="product-tags">
+                            <span>1.0mm & 1.2mm</span>
+                            <span>Anti-Scratch</span>
+                            <span>Acrylic</span>
+                        </div>
+                    </div>
+
+                    <!-- Fancy Doors -->
+                    <div class="glass-card product-card">
+                        <div class="product-icon-wrap">
+                            <i class="fa-solid fa-door-open"></i>
+                        </div>
+                        <h3>Fancy Designer Doors</h3>
+                        <p>Teak wood doors, premium flush doors, designer laminated doors, and membrane doors. Built with solid frames for high security, insulation, and elegance.</p>
+                        <div class="product-tags">
+                            <span>Solid Core</span>
+                            <span>Laminated</span>
+                            <span>Veneer Finish</span>
+                        </div>
+                    </div>
+
+                    <!-- Kitchen Accessories -->
+                    <div class="glass-card product-card">
+                        <div class="product-icon-wrap">
+                            <i class="fa-solid fa-kitchen-set"></i>
+                        </div>
+                        <h3>Kitchen Accessories</h3>
+                        <p>Premium modular kitchen baskets, pull-outs, corner systems, tall pantry units, and cutlery organizers. Highly resistant to rust and grease.</p>
+                        <div class="product-tags">
+                            <span>SS-304 Grade</span>
+                            <span>Soft-Close</span>
+                            <span>Tandem Boxes</span>
+                        </div>
+                    </div>
+
+                    <!-- Hardware -->
+                    <div class="glass-card product-card">
+                        <div class="product-icon-wrap">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                        </div>
+                        <h3>Premium Hardware</h3>
+                        <p>Architectural hardware including mortise locks, cabinet designer handles, hydraulic soft-close hinges, heavy-duty drawer slides, and smart locks.</p>
+                        <div class="product-tags">
+                            <span>Soft Close</span>
+                            <span>Brass & SS</span>
+                            <span>Smart Access</span>
+                        </div>
+                    </div>
+
+                    <!-- Showroom Exclusive -->
+                    <div class="glass-card product-card highlight-card">
+                        <div class="product-icon-wrap">
+                            <i class="fa-solid fa-crown text-gold"></i>
+                        </div>
+                        <h3>Exclusive Showroom</h3>
+                        <p>Visit our showroom in Amroha to explore physical catalogues, tactile samples, and receive personalized consultancy for your dream home project.</p>
+                        <a href="#contact" class="link-btn">Contact Us <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3D Interactive Studio (Visualizer) -->
+        <section id="visualizer-section" class="visualizer-section glass-section">
+            <div class="section-container">
+                <div class="grid grid-visualizer">
+                    <!-- Left: Description and Controls -->
+                    <div class="visualizer-content">
+                        <span class="section-subtitle">INTERACTIVE STUDIO</span>
+                        <h2 class="section-title">3D Material Visualizer</h2>
+                        <p class="section-desc">
+                            Select and customize materials on our interactive 3D cabinet door and handle model. Rotate, zoom, and test combinations before ordering.
+                        </p>
+                        
+                        <div class="control-group">
+                            <label class="control-label">Cabinet Finish (Laminate / Wood)</label>
+                            <div class="control-options" id="cabinet-finishes">
+                                <button class="option-btn active" data-type="wood" data-value="teak" style="background: linear-gradient(135deg, #c48c46, #805623);">Teak Wood</button>
+                                <button class="option-btn" data-type="wood" data-value="walnut" style="background: linear-gradient(135deg, #5b3f27, #332011);">Walnut Wood</button>
+                                <button class="option-btn" data-type="laminate" data-value="marble" style="background: linear-gradient(135deg, #ffffff, #e0e0e0); color: #333;">Marble Laminate</button>
+                                <button class="option-btn" data-type="color" data-value="forest" style="background: #1b3d2f;">Forest Matte</button>
+                            </div>
+                        </div>
+
+                        <div class="control-group">
+                            <label class="control-label">Designer Handle Finish</label>
+                            <div class="control-options" id="handle-finishes">
+                                <button class="option-btn active" data-value="gold" style="background: radial-gradient(circle, #ffe28a, #c49925); color: #000;">Gold Brass</button>
+                                <button class="option-btn" data-value="chrome" style="background: radial-gradient(circle, #f0f0f0, #969696); color: #000;">Chrome Steel</button>
+                                <button class="option-btn" data-value="black" style="background: #111;">Matte Black</button>
+                            </div>
+                        </div>
+
+                        <div class="visualizer-tip">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <span>Tip: Drag left or right on the 3D viewer to rotate the cabinet door.</span>
+                        </div>
+                    </div>
+
+                    <!-- Right: Canvas Container -->
+                    <div class="visualizer-canvas-container">
+                        <div class="canvas-header">
+                            <span class="status-indicator"><span class="dot pulse"></span> Live 3D Model</span>
+                            <button id="reset-3d-cam" class="reset-cam-btn" title="Reset View"><i class="fa-solid fa-arrows-spin"></i> Reset View</button>
+                        </div>
+                        <div class="canvas-wrapper">
+                            <canvas id="visualizer-canvas"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Quality standards -->
+        <section id="quality" class="quality-section">
+            <div class="section-container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">MATERIAL EXCELLENCE</span>
+                    <h2 class="section-title">ISI Certified Engineering</h2>
+                    <p class="section-desc max-w-600">Our plywood meets the highest Indian Standards (ISI) to guarantee lifetime defense against environmental hazards.</p>
+                </div>
+
+                <div class="grid grid-2 quality-grid">
+                    <div class="glass-card quality-card">
+                        <div class="card-tag tag-green">IS:710 Certified</div>
+                        <h3>BWP Marine Plywood</h3>
+                        <p>Boiling Water Proof marine grade panels manufactured with premium selected veneers and bonded with high-grade phenol formaldehyde synthetic resin. Tested to withstand 72 hours of constant boiling water without separation.</p>
+                        <ul class="quality-specs">
+                            <li><i class="fa-solid fa-shield text-gold"></i> Termite, borer, and fungus resistant</li>
+                            <li><i class="fa-solid fa-droplet text-gold"></i> 100% waterproof for kitchens & bathrooms</li>
+                            <li><i class="fa-solid fa-compress text-gold"></i> High density and tensile strength</li>
+                        </ul>
+                    </div>
+
+                    <div class="glass-card quality-card">
+                        <div class="card-tag tag-amber">IS:303 Certified</div>
+                        <h3>Moisture Resistant Plywood</h3>
+                        <p>MR commercial grade plywood suited for dry interior installations like bedroom wardrobes, office tables, wall paneling, and partition walls. Bonded with melamine-urea-formaldehyde synthetic resin for structural stability.</p>
+                        <ul class="quality-specs">
+                            <li><i class="fa-solid fa-couch text-gold"></i> Ideal for high-end carpentry</li>
+                            <li><i class="fa-solid fa-bug text-gold"></i> Chemically treated against insects</li>
+                            <li><i class="fa-solid fa-minimize text-gold"></i> Low emissions (ECO Friendly)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section glass-section">
+            <div class="section-container">
+                <div class="contact-details text-center">
+                    <span class="section-subtitle">VISIT SHOWROOM</span>
+                    <h2 class="section-title">Get in Touch with Anas Traders</h2>
+                    <p class="section-desc max-w-600">Have a question? Message us directly on WhatsApp or visit our showroom in Amroha. We serve clients across Uttar Pradesh.</p>
+                    
+                    <div class="contact-info-list" style="flex-direction: row; justify-content: center; flex-wrap: wrap; gap: 40px;">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="info-text text-left">
+                                <h4>Showroom Address</h4>
+                                <p>Bypass Road Near PNB, Amroha<br>Uttar Pradesh 244221</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="info-text text-left">
+                                <h4>Contact Numbers</h4>
+                                <p>+91 8171918907<br>WA: +91 9368385527</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map Placeholder/Iframe Container -->
+                    <div class="map-container max-w-600" style="margin-top: 40px;">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=Anas+Plywood+Dealer,+Amroha&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                            width="100%" 
+                            height="300" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bottom">
+        <div class="footer-container">
+            <div class="footer-info">
+                <a href="#" class="logo">
+                    <span class="logo-main">ANAS</span>
+                    <span class="logo-sub">TRADERS</span>
+                </a>
+                <p>Authorized dealer of premium architectural materials in Amroha, UP. Shaping modern interiors with safety, durability, and timeless luxury.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Browse</h4>
+                <a href="#hero">Home</a>
+                <a href="#about">Legacy</a>
+                <a href="#products">Products</a>
+                <a href="#visualizer-section">3D Studio</a>
+            </div>
+            <div class="footer-social">
+                <h4>Connect</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+                <p class="copyright">&copy; 2026 Anas Traders. All rights reserved. <br>Designed with 3D Interaction.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919368385527" class="whatsapp-float" target="_blank" rel="noopener noreferrer" title="Chat with us on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Three.js Library -->
+    <script type="module" src="app.js"></script>
+
+</body>
+</html>
